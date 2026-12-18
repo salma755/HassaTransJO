@@ -120,4 +120,4 @@ The exact dataset filenames and accepted formats are determined by the data-load
 This project builds on the OPUS-MT Marian checkpoints published by Helsinki-NLP and uses the Transformers ecosystem for model training and inference.
 
 
-This project builds on the OPUS-MT Marian checkpoints published by Helsinki-NLP and uses the Transformers ecosystem for model training and inference.
+
