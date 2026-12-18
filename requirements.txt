@@ -1,0 +1,8 @@
+torch
+transformers>=4.57,<5
+datasets
+sentencepiece
+sacremoses
+accelerate
+sounddevice>=0.4.6
+soundfile>=0.12
